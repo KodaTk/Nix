@@ -2,7 +2,6 @@
 # Nix build outputs
 result
 result-*
-system
 
 # NixOS build artifacts
 *.qcow2

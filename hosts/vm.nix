@@ -14,17 +14,12 @@
 
   imports = [
     ../modules/common/boot.nix
+    ../modules/common/packages.nix
   ];
 
   networking.hostName = "Konix-VM";
 
   time.timeZone = "Europe/Amsterdam";
-
-  environment.systemPackages = with pkgs; [
-    git
-    wget
-    curl
-  ];
 
   nix.settings.experimental-features = [
     "nix-command"
