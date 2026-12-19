@@ -8,5 +8,7 @@
     obsidian
     keepassxc
     krita
+    alacritty
+    pwvucontrol
   ];
 }
