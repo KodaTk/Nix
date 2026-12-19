@@ -15,8 +15,5 @@
 
     # PulseAudio compatibility
     pulse.enable = true;
-
-    # JACK compatibility (useful for audio production)
-    jack.enable = true;
   };
 }

@@ -10,8 +10,6 @@
     };
   };
 
-  services.getty.autologinUser = "koda";
- 
   virtualisation.vmVariant = {
     virtualisation.graphics = true;
 
@@ -19,10 +17,13 @@
       "-vga none"
       "-device virtio-vga-gl"
       "-display gtk,gl=on"
+      "-audiodev pa,id=audio0"
+      "-device ich9-intel-hda"
+      "-device hda-duplex,audiodev=audio0"
     ];
   };
 
-  services.displayManager.ly.enable = true;
+
 
 
 
@@ -30,6 +31,7 @@
     ../modules/common/boot.nix
     ../modules/common/packages.nix
     ../modules/common/audio.nix
+    ../modules/desktop/sddm.nix
   ];
 
   networking.hostName = "Konix-VM";
