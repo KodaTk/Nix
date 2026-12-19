@@ -13,11 +13,10 @@
 
 
   imports = [
-    ./pc-hardware.nix
     ../modules/common/boot.nix
   ];
 
-  networking.hostName = "nixos";
+  networking.hostName = "Konix-VM";
 
   time.timeZone = "Europe/Amsterdam";
 

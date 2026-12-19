@@ -8,7 +8,7 @@
     ../modules/common/base.nix
   ];
 
-  networking.hostName = "Konix"
+  networking.hostName = "Konix";
 
   time.timeZone = "Europe/Amsterdam";
 

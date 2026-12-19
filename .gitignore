@@ -1,0 +1,19 @@
+
+# Nix build outputs
+result
+result-*
+system
+
+# NixOS build artifacts
+*.qcow2
+*.img
+
+# Temporary files
+*.swp
+*~
+.DS_Store
+
+# Secrets
+secrets/
+*.key
+*.pem
