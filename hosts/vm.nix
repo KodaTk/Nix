@@ -21,6 +21,12 @@
 
   time.timeZone = "Europe/Amsterdam";
 
+  users.users.koda = {
+    isNormalUser = true;
+    extraGroups = [ "wheel" ];
+  };
+
+
   nix.settings.experimental-features = [
     "nix-command"
     "flakes"
