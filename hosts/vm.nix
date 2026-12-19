@@ -10,6 +10,7 @@
     };
   };
 
+  services.getty.autologinUser = "koda";
 
 
   imports = [
@@ -26,12 +27,14 @@
     extraGroups = [ "wheel" ];
   };
 
-
   nix.settings.experimental-features = [
     "nix-command"
     "flakes"
   ];
 
+  programs.niri.enable = true;
+
+  nixpkgs.config.allowUnfree = true;
   system.stateVersion = "26.11";
 
 }

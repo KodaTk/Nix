@@ -8,27 +8,57 @@
       url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    noctalia = {
+      url = "github:noctalia-dev/noctalia";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
-  outputs = { self, nixpkgs, home-manager, ... }: {
+  outputs = inputs@{ self, nixpkgs, home-manager, ... }: {
     nixosConfigurations = {
       pc = nixpkgs.lib.nixosSystem {
         system = "x86_64-linux";
 
+        specialArgs = {
+            inherit inputs;
+        };
+
         modules = [
           ./hosts/pc.nix
           home-manager.nixosModules.home-manager
-          ./modules/home-manager.nix
-        ];
+          {
+          home-manager.useGlobalPkgs = true;
+          home-manager.useUserPackages = true;
+
+          home-manager.extraSpecialArgs = {
+              inherit inputs;
+          };
+
+          home-manager.users.koda = import ./home/common.nix;
+          }
+                    ];
       };
 
       vm = nixpkgs.lib.nixosSystem {
         system = "x86_64-linux";
 
+        specialArgs = {
+            inherit inputs;
+        };
         modules = [
           ./hosts/vm.nix
           home-manager.nixosModules.home-manager
-          ./modules/home-manager.nix
+          {
+          home-manager.useGlobalPkgs = true;
+          home-manager.useUserPackages = true;
+
+          home-manager.extraSpecialArgs = {
+              inherit inputs;
+          };
+
+          home-manager.users.koda = import ./home/common.nix;
+          }
         ];
       };
     };
