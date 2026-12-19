@@ -2,8 +2,6 @@
 
 {
   imports = [
-    inputs.noctalia.homeModules.default
-
     ./fish.nix
     ./git.nix
     ./packages.nix

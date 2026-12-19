@@ -1,5 +1,12 @@
-{ ... }:
+{ pkgs, ... }:
 
 {
-  xdg.configFile."niri/config.kdl".source = ./config.kdl;
+  imports = [
+    ./noctalia.nix
+  ];
+
+  xdg.configFile."niri/config.kdl" = {
+    source = ../dotfiles/niri/config.kdl;
+    force = true;
+  };
 }
