@@ -34,6 +34,8 @@
     ../modules/desktop/sddm.nix
   ];
 
+  programs.niri.enable = true;
+
   networking.hostName = "Konix-VM";
 
   time.timeZone = "Europe/Amsterdam";

@@ -1,23 +1,6 @@
 { ... }:
 
 {
-  programs.noctalia = {
-    enable = true;
-
-    settings = {
-      
-    };
-  };
-  
-  programs.niri = {
-    enable = true;
-
-    settings = {
-      spawn-at-startup = [
-        {
-          command = [ "noctalia" ];
-        }
-      ];
-    };
-  };
+  xdg.configFile."niri/config.kdl".source =
+    ../dotfiles/niri/config.kdl;
 }
