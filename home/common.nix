@@ -10,7 +10,7 @@
 
   home.username = "koda";
   home.homeDirectory = "/home/koda";
-  home.file.".face.png".source = ./../dotfiles/images/face;
+  home.file.".face.png".source = ../dotfiles/images/face;
 
   home.stateVersion = "26.11";
 }
