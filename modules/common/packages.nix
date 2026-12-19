@@ -2,6 +2,9 @@
 
 {
   environment.systemPackages = with pkgs; [
+
+    #CLI TOOLS
+    
     git
     wget
     curl
