@@ -8,6 +8,7 @@
     ./git.nix
     ./packages.nix
     ./niri.nix
+    ./noctalia.nix
   ];
 
   home.username = "koda";
