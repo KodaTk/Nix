@@ -28,10 +28,10 @@
 
 
   imports = [
-    ../modules/common/boot.nix
-    ../modules/common/packages.nix
-    ../modules/common/audio.nix
-    ../modules/desktop/sddm.nix
+    ../../modules/common/boot.nix
+    ../../modules/common/packages.nix
+    ../../modules/common/audio.nix
+    ../../modules/desktop/sddm.nix
   ];
 
   programs.niri.enable = true;

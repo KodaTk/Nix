@@ -1,5 +1,5 @@
 {
-  description = "My NixOS configurations";
+  description = "Konix Confs";
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
@@ -11,6 +11,11 @@
 
     noctalia = {
       url = "github:noctalia-dev/noctalia";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
+    inputs.disko = {
+      url = "github:nix-community/disko";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
@@ -25,7 +30,7 @@
         };
 
         modules = [
-          ./hosts/pc.nix
+          ./hosts/pc/pc.nix
           home-manager.nixosModules.home-manager
           {
           home-manager.useGlobalPkgs = true;
@@ -47,7 +52,7 @@
             inherit inputs;
         };
         modules = [
-          ./hosts/vm.nix
+          ./hosts/vm/vm.nix
           home-manager.nixosModules.home-manager
           {
           home-manager.useGlobalPkgs = true;
