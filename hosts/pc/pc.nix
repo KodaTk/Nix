@@ -22,7 +22,7 @@
   programs.appimage.enable = true;
   programs.appimage.binfmt = true;
 
-  networking.hostName = "Konix-VM";
+  networking.hostName = "Konix-PC";
 
   time.timeZone = "Europe/Amsterdam";
 
