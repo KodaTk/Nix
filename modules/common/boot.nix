@@ -1,9 +1,21 @@
 { ... }:
 
+# I have no idea if this works, the vm auto boots the system.
+
 {
-  boot.loader.grub = {
-    enable = true;
-    theme = ../../dotfiles/grub/yorha-2560x1440;
-    gfxmodeEfi = "2560x1440";
+  boot.loader = {
+    efi = {
+      canTouchEfiVariables = true;
+      efiSysMountPoint = "/boot";
+    };
+
+    grub = {
+      enable = true;
+      device = "nodev";
+      efiSupport = true;
+
+      theme = ../../dotfiles/grub/yorha;
+      gfxmodeEfi = "2560x1440";
+    };
   };
 }

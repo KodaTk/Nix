@@ -10,5 +10,13 @@
     krita
     alacritty
     pwvucontrol
+    kdePackages.kdenlive
+    libreoffice
+    steam
+    rnote
+    blender
+    freecad
+    obs-studio
+    kicad
   ];
 }

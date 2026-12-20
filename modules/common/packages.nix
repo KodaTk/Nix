@@ -4,7 +4,6 @@
   environment.systemPackages = with pkgs; [
 
     #CLI TOOLS
-    
     git
     wget
     curl
@@ -13,5 +12,8 @@
     neovim
     pciutils
     usbutils
+
+    #code packages
+    
   ];
 }
