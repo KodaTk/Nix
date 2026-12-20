@@ -1,0 +1,3 @@
+sudo nixos-rebuild build-vm --flake ~/nix#vm
+
+./result/bin/run-Konix-VM-vm

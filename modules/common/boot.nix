@@ -1,11 +1,9 @@
-
 { ... }:
 
 {
-  boot.loader = {
-    systemd-boot.enable = true;
-    efi.canTouchEfiVariables = true;
-
-    timeout = 3;
+  boot.loader.grub = {
+    enable = true;
+    theme = ../../dotfiles/grub/yorha-2560x1440;
+    gfxmodeEfi = "2560x1440";
   };
 }
