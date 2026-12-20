@@ -40,7 +40,7 @@
               inherit inputs;
           };
 
-          home-manager.users.koda = import ./home/common.nix;
+          home-manager.users.koda = import ./home/home_pc.nix;
           }
                     ];
       };

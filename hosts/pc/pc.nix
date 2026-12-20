@@ -6,7 +6,7 @@
     inputs.disko.nixosModules.disko
     ./disko.nix
     ./pc-hardware.nix
-
+    ./nvidia.nix
 
     ../../modules/common/boot.nix
     ../../modules/common/packages.nix
