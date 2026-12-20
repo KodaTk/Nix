@@ -6,9 +6,9 @@
     wayland.enable = true;
 
     theme = "${../../dotfiles/sddm/noctalia}";
-    };
 
-  environment.systemPackages = [
-    pkgs.qt6.qt5compat
-  ];
+    extraPackages = with pkgs; [
+      qt6.qt5compat
+    ];
+  };
 }

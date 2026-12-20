@@ -35,6 +35,10 @@
   ];
 
   programs.niri.enable = true;
+  
+  services.flatpak.enable = true;
+  programs.appimage.enable = true;
+  programs.appimage.binfmt = true;
 
   networking.hostName = "Konix-VM";
 
@@ -42,7 +46,10 @@
 
   users.users.koda = {
     isNormalUser = true;
-    extraGroups = [ "wheel" ];
+    description = "Koda";
+    home = "/home/koda";
+    shell = pkgs.fish;
+    extraGroups = [ "wheel" "docker" "dialout" ]; # sudo
   };
 
   nix.settings.experimental-features = [
