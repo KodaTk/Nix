@@ -35,7 +35,7 @@
   ];
 
   programs.niri.enable = true;
-  
+
   services.flatpak.enable = true;
   programs.appimage.enable = true;
   programs.appimage.binfmt = true;
@@ -44,6 +44,7 @@
 
   time.timeZone = "Europe/Amsterdam";
 
+  users.users.koda.ignoreShellProgramCheck = true;
   users.users.koda = {
     isNormalUser = true;
     description = "Koda";
