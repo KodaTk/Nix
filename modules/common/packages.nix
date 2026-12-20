@@ -17,8 +17,6 @@
 
     #code packages
     wireguard-tools
-    bluez
-    bluez-tools
     polkit_gnome
 
   ];

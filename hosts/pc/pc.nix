@@ -10,6 +10,8 @@
 
     ../../modules/common/boot.nix
     ../../modules/common/packages.nix
+    ../../modules/common/firewall.nix
+    ../../modules/common/bluetooth.nix
     ../../modules/common/audio.nix
     ../../modules/desktop/sddm.nix
   ];
