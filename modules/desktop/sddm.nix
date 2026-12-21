@@ -1,3 +1,6 @@
+{ pkgs, ... }:
+
+
 let
   sddm-astronaut = (pkgs.sddm-astronaut.override {
     embeddedTheme = "japanese_aesthetic";  # or any other theme
@@ -11,8 +14,8 @@ let
     # Optional: Inject custom background image
     installPhase = oldAttrs.installPhase + ''
       chmod u+w $out/share/sddm/themes/sddm-astronaut-theme/Backgrounds/
-      cp ${../../dotfiles/images/wallpapers/wallpapers.png} \
-        $out/share/sddm/themes/sddm-astronaut-theme/Backgrounds/your-custom-background.png
+      cp ${../../dotfiles/images/wallpapers/wallpaper.png} \
+        $out/share/sddm/themes/sddm-astronaut-theme/Backgrounds/wallpaper.png
     '';
   });
 in
