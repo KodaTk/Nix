@@ -1,24 +1,32 @@
 { pkgs, ... }:
 
 let
-  astronaut = pkgs.sddm-astronaut.overrideAttrs (old: {
-    postInstall = (old.postInstall or "") + ''
-      cp ${../../dotfiles/sddm/theme.conf} $out/share/sddm/themes/sddm-astronaut-theme/Configs/theme.conf
+  sddm-astronaut = (pkgs.sddm-astronaut.override {
+    embeddedTheme = "japanese_aesthetic";  # or any other theme
+    themeConfig = {
+      # Customize colors and settings
+      HeaderTextColor = "#d5c4a1";
+      Background = "../../dotfiles/images/wallpapers/wallpaper.jpg";
+      # ... other theme configuration options
+    };
+  }).overrideAttrs (oldAttrs: {
+    # Optional: Inject custom background image
+    installPhase = oldAttrs.installPhase + ''
+      chmod u+w $out/share/sddm/themes/sddm-astronaut-theme/Backgrounds/
+      cp ${../../dotfiles/images/wallpapers/wallpaper.jpg} \
+        $out/share/sddm/themes/sddm-astronaut-theme/Backgrounds/your-custom-background.png
     '';
   });
 in
 {
+  environment.systemPackages = [ sddm-astronaut ];
+  
   services.displayManager.sddm = {
     enable = true;
-    wayland.enable = true;
     package = pkgs.kdePackages.sddm;
-    theme = "sddm-astronaut-theme";
-
-    extraPackages = [
-      astronaut
-      pkgs.kdePackages.qtmultimedia
-      pkgs.kdePackages.qtsvg
-      pkgs.kdePackages.qtvirtualkeyboard
+    extraPackages = with pkgs; [
+      kdePackages.qtmultimedia # Required for video backgrounds/audio
     ];
+    theme = "sddm-astronaut-theme";
   };
 }
