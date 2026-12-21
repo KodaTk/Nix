@@ -7,9 +7,8 @@
     ./disko.nix
     ./pc-hardware.nix
     ./nvidia.nix
+    ./boot.nix
 
-
-    ../../modules/common/boot.nix
     ../../modules/common/packages.nix
     ../../modules/common/firewall.nix
     ../../modules/common/bluetooth.nix
