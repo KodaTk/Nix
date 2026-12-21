@@ -29,6 +29,6 @@
 
 # FIX:
 # Compare the two files:
-# sha256sum /boot/EFI/NixOS-boot/grubx64.efi /boot/EFI/BOOT/BOOTX64.EFI
+# 
 # Copy them over:
 # sudo cp -f /boot/EFI/NixOS-boot/grubx64.efi /boot/EFI/BOOT/BOOTX64.EFI
