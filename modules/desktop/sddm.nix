@@ -3,7 +3,7 @@
 
 let
   sddm-astronaut = (pkgs.sddm-astronaut.override {
-    embeddedTheme = "japanese_aesthetic";  # or any other theme
+    embeddedTheme = "purple_leaves";  # or any other theme
     themeConfig = {
       # Customize colors and settings
       HeaderTextColor = "#d5c4a1";
@@ -14,7 +14,7 @@ let
     # Optional: Inject custom background image
     installPhase = oldAttrs.installPhase + ''
       chmod u+w $out/share/sddm/themes/sddm-astronaut-theme/Backgrounds/
-      cp ${../../dotfiles/images/wallpapers/wallpaper.png} \
+      cp ${../../dotfiles/images/wallpaper.png} \
         $out/share/sddm/themes/sddm-astronaut-theme/Backgrounds/wallpaper.png
     '';
   });
@@ -26,12 +26,12 @@ let
     idle-time=0
 
     [output]
-    name=HDMI-A-4
-    mode=off
+    name=DP-3
+    mode=2560x1440@144
 
     [output]
-    name=DP-3
-    mode=2560×1440@144
+    name=HDMI-A-4
+    mode=off
   '';
 in
 
