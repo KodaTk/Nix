@@ -8,7 +8,6 @@
     ./pc-hardware.nix
     ./nvidia.nix
 
-    ../fix.nix
 
     ../../modules/common/boot.nix
     ../../modules/common/packages.nix
