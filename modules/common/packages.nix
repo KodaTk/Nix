@@ -11,9 +11,11 @@
     tree
     btop
     neovim
+    
     pciutils
     usbutils
     ffmpeg
+    mesa
 
     # For luks encryption disks
     cryptsetup
