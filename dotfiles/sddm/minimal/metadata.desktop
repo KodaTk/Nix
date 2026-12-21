@@ -1,15 +1,16 @@
-; Based on https://github.com/uiriansan/SilentSDDM
-
 [SddmGreeterTheme]
-Name=Chima
-Type=sddm-theme
-Description=Chima SDDM Theme.
+Name=Sugar Candy
+Description=Premium Sugar for SDDM
+Author=Marian Arlt
+Copyright=Copyright (C) 2018 Marian Arlt
 License=GPL-3.0-or-later
-Version=1.0.0
-Theme-Id=chima
-Theme-API=2.0
+Type=sddm-theme
+Version=1.5
+Website=https://framagit.org/MarianArlt/sddm-sugar-candy
+Screenshot=Previews/PartialBlur.png
 MainScript=Main.qml
+ConfigFile=theme.conf
 TranslationsDirectory=translations
-QtVersion=6
-
-ConfigFile=configs/default.conf
+Email=marianarlt@icloud.com
+Theme-Id=sugar-candy
+Theme-API=2.11
