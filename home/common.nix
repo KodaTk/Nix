@@ -4,6 +4,8 @@
   imports = [
     ./fish.nix
     ./git.nix
+
+    ./desktop-entries/common.nix
   ];
 
   home.username = "koda";
