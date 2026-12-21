@@ -18,10 +18,10 @@
       theme = ../../dotfiles/grub/yorha;
       gfxmodeEfi = "2560x1440";
 
-      extraInstallCommands = ''
-        ${pkgs.coreutils}/bin/mkdir -p /boot/EFI/BOOT
-        ${pkgs.coreutils}/bin/cp /boot/EFI/NixOS-boot/grubx64.efi /boot/EFI/BOOT/BOOTX64.EFI
-      '';
+   extraInstallCommands = ''
+     ${pkgs.coreutils}/bin/mkdir -p /boot/EFI/BOOT
+     ${pkgs.coreutils}/bin/cp -f /boot/EFI/NixOS-boot/grubx64.efi /boot/EFI/BOOT/BOOTX64.EFI
+   '';
     };
   };
 }
