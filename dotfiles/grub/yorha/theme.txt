@@ -20,8 +20,8 @@ terminal-height: "100%"
 }
 
 + label {
-    left = 18%
-    top = 94
+    left = 5%
+    top = 20%
     height = 50
     width = 10%
     font = "Comfortaa Bold 32"
