@@ -5,10 +5,10 @@
     enable = true;
     wayland.enable = true;
 
-    theme = "${../../dotfiles/sddm/minimal}";
+    theme = "sddm-astronaut-theme";
 
     extraPackages = with pkgs; [
-      qt6.qtmultimedia
+      sddm-astronaut
     ];
   };
 }
