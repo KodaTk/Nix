@@ -1,24 +1,24 @@
 { pkgs, ... }:
 
+let
+  astronaut = pkgs.sddm-astronaut.overrideAttrs (old: {
+    postInstall = (old.postInstall or "") + ''
+      cp ${../../dotfiles/sddm/theme.conf} $out/share/sddm/themes/sddm-astronaut-theme/Configs/theme.conf
+    '';
+  });
+in
 {
   services.displayManager.sddm = {
     enable = true;
     wayland.enable = true;
-    package = pkgs.kdePackages.sddm; # Required for Qt6 themes
-
+    package = pkgs.kdePackages.sddm;
     theme = "sddm-astronaut-theme";
 
-    extraPackages = with pkgs; [
-      sddm-astronaut
-      kdePackages.qtmultimedia
-      kdePackages.qtsvg
-      kdePackages.qtvirtualkeyboard
+    extraPackages = [
+      astronaut
+      pkgs.kdePackages.qtmultimedia
+      pkgs.kdePackages.qtsvg
+      pkgs.kdePackages.qtvirtualkeyboard
     ];
   };
-
-  # Workaround for SDDM greeter not finding Qt6 QML modules from extraPackages
-  environment.systemPackages = with pkgs; [
-    sddm-astronaut
-    kdePackages.qtmultimedia
-  ];
 }

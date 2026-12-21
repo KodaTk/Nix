@@ -15,6 +15,9 @@
     usbutils
     ffmpeg
 
+    # For luks encryption disks
+    cryptsetup
+
     #code packages
     wireguard-tools
     polkit_gnome
