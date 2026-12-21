@@ -1,4 +1,4 @@
-{ ... }:
+{ pkgs, ... }:
 
 ### Special config cuz whoever tf designed my motherboard doesnt know what theyre doing
 # replaced grubx64.efi with bootx64.efi in the predictable location.
@@ -19,8 +19,8 @@
       gfxmodeEfi = "2560x1440";
 
       extraInstallCommands = ''
-        mkdir -p /boot/EFI/BOOT
-        cp /boot/EFI/NixOS-boot/grubx64.efi /boot/EFI/BOOT/BOOTX64.EFI
+        ${pkgs.coreutils}/bin/mkdir -p /boot/EFI/BOOT
+        ${pkgs.coreutils}/bin/cp /boot/EFI/NixOS-boot/grubx64.efi /boot/EFI/BOOT/BOOTX64.EFI
       '';
     };
   };
