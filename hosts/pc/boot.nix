@@ -30,23 +30,23 @@
     earlySetup = true;
 
     colors = [
-      "111111" # black
-      "a65c5c" # red
-      "82917b" # green
-      "a69a78" # yellow
-      "71899b" # blue
-      "92809b" # magenta
-      "789b9b" # cyan
-      "929292" # white
+      "0c0806" # 0: Default background / black
+      "b87568" # 1: Errors and warnings / muted red
+      "9eaa83" # 2: Success and positive status / sage green
+      "c3a875" # 3: Caution and attention / bronze gold
+      "829bab" # 4: Information and links / steel blue
+      "a18ba0" # 5: Special messages / dusty violet
+      "83aaa3" # 6: Secondary information / muted teal
+      "dadada" # 7: Default text / warm ivory
 
-      "505050" # bright black
-      "c77b7b" # bright red
-      "a5b39c" # bright green
-      "c9b991" # bright yellow
-      "91aabd" # bright blue
-      "b09ab9" # bright magenta
-      "98baba" # bright cyan
-      "dadada" # bright white
+      "62564b" # 8: Muted text and disabled elements
+      "df8b7b" # 9: Important errors / bright red
+      "b9c99a" # 10: Highlighted success / pale sage
+      "e2c48e" # 11: Highlighted warnings / pale gold
+      "a5bdcc" # 12: Highlighted information / pale steel blue
+      "c1a6bd" # 13: Highlighted special messages / pale violet
+      "a5c9c0" # 14: Highlighted secondary information / pale teal
+      "ebebeb" # 15: Bright default text / warm white
     ];
   };
 }
