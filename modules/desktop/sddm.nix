@@ -1,19 +1,17 @@
-{ pkgs, ... }:
-
 let
   sddm-astronaut = (pkgs.sddm-astronaut.override {
     embeddedTheme = "japanese_aesthetic";  # or any other theme
     themeConfig = {
       # Customize colors and settings
       HeaderTextColor = "#d5c4a1";
-      Background = "../../dotfiles/images/wallpapers/wallpaper.jpg";
+      Background = "Backgrounds/wallpaper.png";
       # ... other theme configuration options
     };
   }).overrideAttrs (oldAttrs: {
     # Optional: Inject custom background image
     installPhase = oldAttrs.installPhase + ''
       chmod u+w $out/share/sddm/themes/sddm-astronaut-theme/Backgrounds/
-      cp ${../../dotfiles/images/wallpapers/wallpaper.jpg} \
+      cp ${../../dotfiles/images/wallpapers/wallpapers.png} \
         $out/share/sddm/themes/sddm-astronaut-theme/Backgrounds/your-custom-background.png
     '';
   });
@@ -23,6 +21,7 @@ in
   
   services.displayManager.sddm = {
     enable = true;
+    wayland.enable = true;
     package = pkgs.kdePackages.sddm;
     extraPackages = with pkgs; [
       kdePackages.qtmultimedia # Required for video backgrounds/audio
