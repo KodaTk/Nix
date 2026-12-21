@@ -1,6 +1,5 @@
-{ ... }:
 
-# I have no idea if this works, the vm auto boots the system.
+{ ... }:
 
 {
   boot.loader = {
@@ -18,4 +17,14 @@
       gfxmodeEfi = "2560x1440";
     };
   };
+
+  # man idfk it worked somehow i hate ts
+  system.activationScripts.efiFallbackPlaceholder = {
+    text = ''
+      mkdir -p /boot/EFI/BOOT
+      touch /boot/EFI/BOOT/BOOTX64.EFI
+    '';
+    deps = [ "specialfs" ];
+  };
 }
+
