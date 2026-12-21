@@ -10,6 +10,7 @@
     ./packages/control.nix
     ./packages/coding.nix
     ./packages/media.nix
+    ./packages/creative.nix
   ];
 
   home.stateVersion = "26.11";

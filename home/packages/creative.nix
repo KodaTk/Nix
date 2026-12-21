@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ pkgs, inputs, ... }:
 
 {
   home.packages = with pkgs; [
@@ -8,5 +8,6 @@
     freecad
     obs-studio
     kicad
+    #bambu-studio
   ];
 }

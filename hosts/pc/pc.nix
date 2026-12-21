@@ -8,6 +8,7 @@
     ./pc-hardware.nix
     ./nvidia.nix
     ./boot.nix
+    ./swap.nix
 
     ../../modules/common/packages.nix
     ../../modules/common/firewall.nix
