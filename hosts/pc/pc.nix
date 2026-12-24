@@ -18,6 +18,8 @@
   ];
 
   programs.niri.enable = true;
+  # for bambu lab btw.
+  systemd.user.services.niri.enableDefaultPath = false;
 
   services.flatpak.enable = true;
   programs.appimage.enable = true;
