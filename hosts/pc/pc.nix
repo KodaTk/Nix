@@ -15,6 +15,7 @@
     ../../modules/common/bluetooth.nix
     ../../modules/common/audio.nix
     ../../modules/desktop/sddm.nix
+    ../../modules/common/opentablet.nix
   ];
 
   programs.niri.enable = true;

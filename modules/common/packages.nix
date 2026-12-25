@@ -17,6 +17,8 @@
     ffmpeg
     mesa
     xwayland-satellite
+    python3
+    
 
     # For luks encryption disks
     cryptsetup

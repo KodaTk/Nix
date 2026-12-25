@@ -12,6 +12,7 @@
     ./packages/media.nix
     ./packages/creative.nix
     ./packages/gaming.nix
+    ./packages/school.nix
   ];
 
   home.stateVersion = "26.11";
